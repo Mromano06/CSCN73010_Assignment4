@@ -2,6 +2,7 @@
 requires=["setuptools>=61"]
 build-backend="setuptools.build_meta"
 [project]
-name="movie-booking-system"
-version="1.0.0"
-description="Assignment starter repository"
+name = "movie-booking-system"
+version = "1.0.0"
+description = "A movie ticket booking system"
+readme = {file = "README.md", content-type = "text/markdown"}
